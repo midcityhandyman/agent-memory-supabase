@@ -1,5 +1,3 @@
-from datetime import timedelta
-
 import pytest
 
 from agent_memory import HashEmbedder, MemoryClient, RankingConfig
